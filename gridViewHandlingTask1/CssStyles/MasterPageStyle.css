@@ -1,0 +1,92 @@
+﻿body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f2f4f4;
+}
+
+html[dir="rtl"] body {
+    font-family: 'Cairo', 'Tahoma', sans-serif; 
+ 
+}
+
+.MainMasterContainer {
+    background-color: #f2f4f4;
+  /*  height: 100vh;*/
+}
+
+#header {
+    background-color: #6F8FAF;
+    color: white;
+    padding: 5px;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#sidebar {
+    height: 100%;
+    width: 150px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background: #B6D0E2;
+    padding-block-start: 20px;
+    overflow-x: hidden;
+    margin-inline-start: 20px;
+}
+
+    #sidebar input {
+        margin-inline-start: 10px;
+        margin-block-end: 3px;
+    }
+
+    html[dir="rtl"] #sidebar {
+        left: auto !important;
+        right: 0 !important;
+    }
+
+#sidebar a {
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    display: block;
+
+}
+
+
+#sidebar a:hover {
+    background-color: #ccc;
+}
+
+
+#footer {
+    background: #6F8FAF;
+/*   position: fixed;
+*/   bottom: 0;
+    color: white;
+    text-align: center;
+    width: 100%;
+}
+
+.contentCenter {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    height: 100vh;
+    margin-block-end: 70px;
+    
+   /* margin-bottom: 70px;*/
+
+}
+
+.btnGenderChartContaier,
+.btnLanguageChartContaier {
+    font-size: 12px;
+    width: 100px;
+    white-space: normal;
+    word-wrap: break-word;
+}

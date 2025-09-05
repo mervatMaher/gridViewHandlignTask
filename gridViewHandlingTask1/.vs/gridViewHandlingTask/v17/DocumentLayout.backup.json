@@ -1,0 +1,263 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\newpages\\userdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\userdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\newpages\\usersingender.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\usersingender.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|c:\\users\\mmaher\\source\\repos\\gridviewtask1\\gridviewhandlingtask\\newpages\\errorpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\errorpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\helpermethods\\xmllogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:helpermethods\\xmllogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\newpages\\addclientform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\addclientform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|c:\\users\\mmaher\\source\\repos\\gridviewtask1\\gridviewhandlingtask\\newpages\\loginpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\loginpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\newpages\\addclientform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\addclientform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|c:\\users\\mmaher\\source\\repos\\gridviewtask1\\gridviewhandlingtask\\newpages\\errorpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\errorpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\newpages\\usersingender.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\usersingender.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\newpages\\testerror.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\testerror.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\newpages\\userlanguages.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\userlanguages.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\newpages\\testerror.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E67AAF66-35CC-4B8A-888B-0443B605C13E}|gridViewHandlingTask.csproj|solutionrelative:newpages\\testerror.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 604,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorPage.aspx",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\ErrorPage.aspx",
+              "RelativeDocumentMoniker": "NewPages\\ErrorPage.aspx",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\ErrorPage.aspx",
+              "RelativeToolTip": "NewPages\\ErrorPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-07T14:23:08.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddClientForm.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\AddClientForm.aspx.cs",
+              "RelativeDocumentMoniker": "NewPages\\AddClientForm.aspx.cs",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\AddClientForm.aspx.cs",
+              "RelativeToolTip": "NewPages\\AddClientForm.aspx.cs",
+              "ViewState": "AgIAAKgBAAAAAAAAAAAUwLEBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T14:22:24.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Global.asax.cs",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\Global.asax.cs",
+              "RelativeToolTip": "Global.asax.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwDEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T13:36:16.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\UserDetails.aspx.cs",
+              "RelativeDocumentMoniker": "NewPages\\UserDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\UserDetails.aspx.cs",
+              "RelativeToolTip": "NewPages\\UserDetails.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwBsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T13:09:15.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersInGender.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\UsersInGender.aspx.cs",
+              "RelativeDocumentMoniker": "NewPages\\UsersInGender.aspx.cs",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\UsersInGender.aspx.cs",
+              "RelativeToolTip": "NewPages\\UsersInGender.aspx.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAnwBAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:53:45.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "XmlLogger.cs",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\HelperMethods\\XmlLogger.cs",
+              "RelativeDocumentMoniker": "HelperMethods\\XmlLogger.cs",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\HelperMethods\\XmlLogger.cs",
+              "RelativeToolTip": "HelperMethods\\XmlLogger.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAnwA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:28:45.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogInPage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\LogInPage.aspx.cs",
+              "RelativeDocumentMoniker": "NewPages\\LogInPage.aspx.cs",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\LogInPage.aspx.cs",
+              "RelativeToolTip": "NewPages\\LogInPage.aspx.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T14:32:40.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddClientForm.aspx",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\AddClientForm.aspx",
+              "RelativeDocumentMoniker": "NewPages\\AddClientForm.aspx",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\AddClientForm.aspx",
+              "RelativeToolTip": "NewPages\\AddClientForm.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-07T14:27:15.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ErrorPage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\ErrorPage.aspx.cs",
+              "RelativeDocumentMoniker": "NewPages\\ErrorPage.aspx.cs",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\ErrorPage.aspx.cs",
+              "RelativeToolTip": "NewPages\\ErrorPage.aspx.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T14:30:36.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsersInGender.aspx",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\UsersInGender.aspx",
+              "RelativeDocumentMoniker": "NewPages\\UsersInGender.aspx",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\UsersInGender.aspx",
+              "RelativeToolTip": "NewPages\\UsersInGender.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-07T12:42:59.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TestError.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\TestError.aspx.cs",
+              "RelativeDocumentMoniker": "NewPages\\TestError.aspx.cs",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\TestError.aspx.cs",
+              "RelativeToolTip": "NewPages\\TestError.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAArwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:15:58.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserLanguages.aspx",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\UserLanguages.aspx",
+              "RelativeDocumentMoniker": "NewPages\\UserLanguages.aspx",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\UserLanguages.aspx",
+              "RelativeToolTip": "NewPages\\UserLanguages.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-07T12:42:49.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TestError.aspx",
+              "DocumentMoniker": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\TestError.aspx",
+              "RelativeDocumentMoniker": "NewPages\\TestError.aspx",
+              "ToolTip": "C:\\Users\\mmaher\\source\\repos\\gridViewTask1\\gridViewHandlingTask\\NewPages\\TestError.aspx",
+              "RelativeToolTip": "NewPages\\TestError.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-07T12:25:59.881Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 207,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

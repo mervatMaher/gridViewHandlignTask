@@ -1,0 +1,43 @@
+﻿body {
+    font-family: Arial;
+    margin: 0;
+}
+
+.LogInFormContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #ffebee;
+    border: 2px solid #6e2c00;
+    border-radius: 8px;
+    margin-block-start: 50px;
+}
+.userNameField,
+.passwordField {
+    display: flex;
+    padding: 15px;
+}
+.userNameTextBox,
+.PasswordTextBox {
+    padding-inline-start: 15px;
+}
+.Login-Button {
+    width: 150px;
+    margin-block-end: 10px;
+ }
+
+.clickButtonLogIn {
+    display: flex;
+    flex-direction: column;
+}
+.result-Message {
+    padding-block-end: 8px;
+}
+
+.headLogIn,
+.helloLogIn {
+    font-weight: bold;
+    font-size: 24px;
+}
+

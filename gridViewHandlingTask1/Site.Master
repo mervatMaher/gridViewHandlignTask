@@ -1,0 +1,95 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="gridViewHandlingTask.Site" %>
+
+<!DOCTYPE html>
+
+<html  lang="<%= System.Threading.Thread.CurrentThread.CurrentUICulture.TwoLetterISOLanguageName %>" 
+     dir="<%= (System.Threading.Thread.CurrentThread.CurrentUICulture.TextInfo.IsRightToLeft ? "rtl" : "ltr") %>"
+    >
+
+<head runat="server">
+    <title></title>
+    <link href="/CssStyles/MasterPageStyle.css" rel="stylesheet" type="text/css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+       
+    </asp:ContentPlaceHolder>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const isRTL = document.documentElement.dir === "rtl";
+        const sidebar = document.getElementById("sidebar");
+
+        if (isRTL) {
+            sidebar.style.left = "auto";
+            sidebar.style.right = "0";
+        } else {
+            sidebar.style.left = "0";
+            sidebar.style.right = "auto";
+        }
+    });
+    </script>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="MainMasterContainer">
+            <div id="header">
+                <div class="switchLanguages">
+                    <asp:Button ID="btnEnglish" runat="server" Text="<%$ Resources: demo, btnEnglish %>" OnClick="vEngilshLanguage" 
+                        CausesValidation="false"  
+                        ValidationGroup=""   
+                        /> 
+                <asp:Button ID="btnArabic" runat="server" Text="<%$ Resources: demo, btnArabic %>" 
+                    OnClick="btnArabic_Click"
+                    CausesValidation="false"  
+                    ValidationGroup="" 
+                    /> 
+
+            </div>
+                <asp:Label ID="lblHeaderText" runat="server" Text="<%$ Resources: Master, lblHeaderText  %>" ></asp:Label>
+        
+            </div>        
+            <div id="sidebar" >
+
+                <asp:Button ID="btnLogInButton" runat="server"
+                   style="font-size: 12px; width: 100px; white-space: normal;word-wrap: break-word;  margin-inline-start: 10px;margin-block-end: 3px;"
+                    Text="<%$ Resources: Master, btnLogIn %>" 
+                    onClick="btnLogInButton_Click"/>
+                <br />
+             
+           
+               <asp:Button ID="btnLogOut" runat="server"
+                   Text="<%$ Resources: Master, btnLogOut %>" 
+                    style="font-size: 12px; width: 100px; white-space: normal;word-wrap: break-word;  margin-inline-start: 10px;margin-block-end: 3px;"
+                     CausesValidation="false"  
+                   ValidationGroup=""   
+                   OnClick="btnLogOut_Click" />
+                   <br />
+                 <%--chart container--%>
+                <asp:Button ID="btnGenderChart" runat="server" 
+                    CssClass ="btnGenderChartContaier"
+                    Text="<%$ Resources:UsersInGender, lblGender%>"   style="font-size: 12px; width: 100px; white-space: normal;word-wrap: break-word;  margin-inline-start: 10px;margin-block-end: 3px;"
+                    onClick="btnGenderChart_Click"/>
+                   <br />
+                <asp:Button ID="btnUserLanguageChart" runat="server" style="font-size: 12px; width: 100px; white-space: normal;word-wrap: break-word;  margin-inline-start: 10px;margin-block-end: 3px;"
+                     CssClass ="btnLanguageChartContaier"
+                    Text="<%$ Resources:UserLanguages, btnLanguage%>" 
+                    onClick="btnUserLanguageChart_Click" />     
+            </div>
+            
+            <div class="contentCenter">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+
+                </asp:ContentPlaceHolder>
+            </div>
+            
+            <div id="footer">
+                <asp:Label ID="lblFooter" runat="server" Text="GidViewHandlingTask : (9/7/2025)"></asp:Label>
+            </div>
+
+        </div>
+    </form> 
+<%--        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>--%>
+
+</body>
+</html>

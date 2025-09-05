@@ -1,0 +1,73 @@
+﻿body {
+    font-family: Arial;
+    margin: 0;
+}
+
+
+
+.mainClientData {
+    background: #d6eaf8;
+    width: 350px;
+    height: 450px;
+    border-radius: 10px;
+    border: 1px solid black;
+    padding-inline-start: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.mainClientData {
+    padding-block-start: 30px;
+   /* padding-top: 30px;*/
+}
+
+    .cpPerviewClientData .header {
+        font-weight: bold;
+    }
+
+
+.cpNameContainer,
+.cpUserNameContainer,
+.DateOfBirthCpConatainer,
+.lblCpPhoneNumberContainer,
+.lblCpClientGenderContainer,
+.lblCpClientTypeContainer,
+.lblCpLanguageContainer {
+
+    margin-block-end: 10px;
+}
+
+
+.mainClientData input {
+    margin-block-start: 5px;
+/*    margin-top: 5px;
+*/    width: 86px;
+    font-size: 12px;
+}
+.cpPerviewClientData > div > :first-child,
+.lblImage  {
+    display: inline-block;
+    width: 150px;
+}
+.ImageContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.imageLabelAndUploadFileContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.imageWithButtonsContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.lblImage {
+    font-weight : bold;
+}
+
+
+

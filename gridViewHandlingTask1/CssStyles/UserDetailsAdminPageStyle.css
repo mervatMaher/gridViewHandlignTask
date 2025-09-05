@@ -1,0 +1,183 @@
+﻿body {
+    font-family: Arial;
+    margin: 0;
+}
+.paragraphAndButtonContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.buttonSubmitSearch input,
+.AddUserButton input {
+    background: #1e88e5;
+    color: white;
+    border: 2px;
+}
+.paragraphSearch {
+    font-weight: bold;
+    padding-block-start: 10px;
+/*    padding-top: 10px;
+*/}
+
+
+.SelectValuesForSearch {
+    display: flex;
+    justify-content: center;
+}
+
+.UsersDropDownSelect,
+.GenderDropDownSelect {
+    width: 250px;
+    height: 30px;
+    border-radius: 3px;
+    margin-block-end: 30px;
+/*    margin-bottom: 30px;
+*/}
+
+.AddAndDeleteButtonsContainer {
+    display: flex;
+    justify-content: flex-end;
+    
+}
+
+    .AddAndDeleteButtonsContainer input {
+        background: #e53935 !important;
+        border: 2px !important;
+        color: white !important;
+  
+    }
+
+    .AddAndDeleteButtonsContainer .AddNewClientContainer {
+        background: #1e88e5;
+        border: 2px;
+        text-align: center;
+        margin-inline-start: 5px;
+        width: 110px;
+        height: 26px;
+    }
+.AddNewClientContainer a {
+    color: white;
+    text-decoration: none;
+  
+}
+
+.MainUsersGrind {
+    position: relative;
+}
+
+.ChildUsersGrid {
+    font-size: 15px;
+    margin-block-start: 10px;
+    margin-block-end: 25px;
+
+/*    margin-bottom: 25px;
+*/}
+
+    .ChildUsersGrid input {
+        max-width: 100px !important;
+    }
+
+    .ChildUsersGrid tr td span {
+        display: block !important;
+        word-wrap: break-word !important;
+        white-space: normal !important;
+        max-width: 110px !important;
+    }
+     
+    .ChildUsersGrid th,
+    .ChildUsersGrid td {
+        border: 1px solid #566573;
+        padding: 5px;
+    }
+
+    .revAddUserName span,
+    .revAddNewName span {
+        display: flow;
+    }
+
+.AddNewClientContainer a {
+    background: #1e88e5;
+    color: white;
+    border: 2px;
+}
+.rfvForInputs {
+    font-size: 12px;
+}
+
+
+.editContainer span {
+    font-size: 12px;
+}
+
+/*.editContainer {
+    height: 100px;
+}*/
+
+/*.editContainer .tbPhone {
+    padding-top: 25px;
+}*/
+
+
+.sortColumnsContainer {
+    display: flex;
+    margin-block-start: 5px;
+  /*  margin-top: 5px;*/
+}
+
+.modalContainer {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+}
+
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 400px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.cancelbtn,
+.deletebtn {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.cancelbtn {
+    background-color: #ccc;
+}
+.deletebtn {
+    background-color: #f44336;
+    color: white;
+}
+.btnSortClass {
+    margin-left: 15px;
+    background: #d5dbdb;
+    border: 1px solid black;
+    text-align: center;
+    width: 100px;
+    border-radius: 3px;
+
+}
+
+
+
+
+
+
+
+

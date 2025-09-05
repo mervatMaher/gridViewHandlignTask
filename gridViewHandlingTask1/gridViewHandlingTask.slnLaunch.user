@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "gridViewHandlingTask.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\WebServiceProject\\WebServiceProject.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

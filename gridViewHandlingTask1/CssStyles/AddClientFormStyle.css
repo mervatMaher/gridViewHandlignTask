@@ -1,0 +1,58 @@
+﻿body {
+    font-family: Arial;
+    margin: 0;
+}
+
+.AddOrEditMainContainer h3 {
+    padding-block-start: 5px;
+/*    padding-top: 5px;*/
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.formAddClientContainer {
+    background: #d6eaf8;
+    width: 470px;
+    height: 630px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 10px;
+    border: 1px solid black;
+    padding-inline-start: 20px;
+ 
+}
+
+    .formAddClientContainer > div > span:first-child,
+    .imageLabelAndUploadFileContainer span,
+    .AddPhoneNumberContainer label,
+    .divNewPasswordField label {
+        display: inline-block;
+        width: 130px;
+    }
+
+    .formAddClientContainer > div > input,
+    .formAddClientContainer > div > select {
+        margin-block-end: 10px;
+      /*  margin-bottom: 10px;*/
+    }
+
+.GenderListcontainer select,
+.LanguageListContainer select,
+.UserTypeListContainer select {
+    width : 80px;
+}
+
+
+.NameFieldContainer {
+    margin-block-start: 10px;
+/*    margin-top: 10px;*/
+}
+
+    .ImageContainer {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+    }
+
+
